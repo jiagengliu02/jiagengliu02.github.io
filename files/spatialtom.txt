@@ -1,0 +1,8 @@
+@misc{yin2026spatialtom,
+      title={{SpatialToM}: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence},
+      author={Yin, Han and Hong, Yining and Liu, Jiageng and Chen, Jieneng and Zhang, Ruohan and Li, Manling and Li, Fei-Fei and Wu, Jiajun and Shu, Tianmin and Guibas, Leonidas and Choi, Yejin},
+      year={2026},
+      eprint={2611.36849},
+      archivePrefix={arXiv},
+      url={https://arxiv.org/abs/2611.36849},
+}
